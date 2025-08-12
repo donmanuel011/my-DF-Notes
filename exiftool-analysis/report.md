@@ -30,4 +30,5 @@ Metadata indicates it was created with **GIMP**, and multiple editing histories 
 No GPS or camera EXIF data suggests the file is not directly from a camera but rather processed or composited from other sources.
 
 ## 🖼️ Screenshots
-![alt text](image-1.png)
+
+![alt text](screenshots/image-1.png)
