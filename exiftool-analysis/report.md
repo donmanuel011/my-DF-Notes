@@ -31,4 +31,10 @@ No GPS or camera EXIF data suggests the file is not directly from a camera but r
 
 ## 🖼️ Screenshots
 
-![alt text](screenshots/image-1.png)
+![Screenshot 1](screenshots/1.jpg)  
+![Screenshot 2](screenshots/2.jpg)  
+![Screenshot 3](screenshots/3.jpg)  
+![Screenshot 4](screenshots/4.jpg)
+![Screenshot 5](screenshots/5.jpg)
+
+
